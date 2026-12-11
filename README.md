@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Alan Sobenes. One person, a fleet of AI agents, shipping like a team. Founder & CEO of FITREPS, builder of Agent Factory, Los Angeles CA" width="100%">
+  <img src="./assets/hero.svg" alt="AI · Engineering · Fitness · Consulting. Co-founder &amp; CEO of FITREPS, Los Angeles CA" width="100%">
 </div>
 
 <br>
 
 ## `>` whoami
 
-**One person. A fleet of AI agents. Shipping like a team.**
+**AI · Engineering · Fitness · Consulting**
 
 By day I'm an enterprise consultant shipping platform and AI-enablement work inside a Fortune 100
-environment. The rest of the time I'm founder and CEO of **[FITREPS](https://fitreps.com)**, and I
+environment. The rest of the time I'm co-founder & CEO of **[FITREPS](https://fitreps.com)**, and I
 build automation and web systems for businesses that want more done without hiring more people.
 
 Most of what I ship is private. This page is the part I can show you.
@@ -29,7 +29,7 @@ Most of what I ship is private. This page is the part I can show you.
 <td width="50%" valign="top">
 
 ### FITREPS
-**Founder & CEO** · [fitreps.com](https://fitreps.com)
+**Co-founder & CEO** · [fitreps.com](https://fitreps.com)
 
 A creator-first fitness marketplace. Creators publish
 structured training and nutrition programs; members
@@ -48,8 +48,8 @@ actually *works*, not what goes viral.
 A team of AI agents, each with its own lane, sharing
 one memory and one knowledge base. They plan, build
 and report, and nothing counts as done without
-evidence. It's how one person keeps a company, client
-work and a day job moving at once.
+evidence. It's how I keep a company, client work,
+a day job all moving at once.
 
 `Claude` `MCP` `Knowledge graphs` `Python` `AWS`
 
