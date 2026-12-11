@@ -16,7 +16,7 @@ Most of what I ship is private. This page is the part I can show you.
 
 <div align="center">
   <a href="mailto:alansobenes@gmail.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Hire_me-22d3ee?style=for-the-badge&logo=gmail&logoColor=0f172a" alt="Hire me"></a>
-  <a href="https://fitreps.com"><img src="https://img.shields.io/badge/Follow_FITREPS-0f172a?style=for-the-badge&logoColor=white" alt="Follow FITREPS"></a>
+  <a href="https://fitreps.com"><img src="https://img.shields.io/badge/Sign_up_for_FITREPS-0f172a?style=for-the-badge&logoColor=white" alt="Sign up for FITREPS"></a>
   <a href="mailto:alansobenes@gmail.com?subject=Let's%20book%20a%20call"><img src="https://img.shields.io/badge/Book_a_call-0f172a?style=for-the-badge&logo=googlecalendar&logoColor=22d3ee" alt="Book a call"></a>
 </div>
 
