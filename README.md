@@ -1,29 +1,24 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Alan Sobenes — Founder & CEO of FITREPS, agent-systems architect, Los Angeles CA" width="100%">
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/alan-sobenes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:alansobenes@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email"></a>
-  <img src="https://img.shields.io/badge/AWS_DevOps_Engineer-Professional-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified DevOps Engineer – Professional">
-  <img src="https://komarev.com/ghpvc/?username=AlanSobenes&style=for-the-badge&color=22d3ee&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="./assets/hero.svg" alt="Alan Sobenes. One person, a fleet of AI agents, shipping like a team. Founder & CEO of FITREPS, builder of Agent Factory, Los Angeles CA" width="100%">
 </div>
 
 <br>
 
 ## `>` whoami
 
-I build **systems that build systems**.
+**One person. A fleet of AI agents. Shipping like a team.**
 
 By day I'm an enterprise consultant shipping platform and AI-enablement work inside a Fortune 100
-environment. The rest of the time I'm founder and CEO of **FITREPS, Inc.**, and I'm building the
-agent tooling that lets one person deliver like a team — an orchestrator that reads a versioned
-knowledge base, writes the spec, dispatches parallel coding agents, and refuses to call anything
-done without evidence.
+environment. The rest of the time I'm founder and CEO of **[FITREPS](https://fitreps.com)**, and I
+build automation and web systems for businesses that want more done without hiring more people.
 
 Most of what I ship is private. This page is the part I can show you.
+
+<div align="center">
+  <a href="mailto:alansobenes@gmail.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Hire_me-22d3ee?style=for-the-badge&logo=gmail&logoColor=0f172a" alt="Hire me"></a>
+  <a href="https://fitreps.com"><img src="https://img.shields.io/badge/Follow_FITREPS-0f172a?style=for-the-badge&logoColor=white" alt="Follow FITREPS"></a>
+  <a href="mailto:alansobenes@gmail.com?subject=Let's%20book%20a%20call"><img src="https://img.shields.io/badge/Book_a_call-0f172a?style=for-the-badge&logo=googlecalendar&logoColor=22d3ee" alt="Book a call"></a>
+</div>
 
 <br>
 
@@ -33,58 +28,30 @@ Most of what I ship is private. This page is the part I can show you.
 <tr>
 <td width="50%" valign="top">
 
-### 🏋️ FITREPS
-**Founder & CEO** · creator-first fitness marketplace
+### FITREPS
+**Founder & CEO** · [fitreps.com](https://fitreps.com)
 
-Creators publish structured training and nutrition
-programs; users execute them, track real progress, and
-pay by subscription or day pass. Built on AWS with
-Stripe Connect, a 70/30 creator split, and discovery
-weighted by what actually *works* rather than what
-goes viral.
+A creator-first fitness marketplace. Creators publish
+structured training and nutrition programs; members
+follow them, track real progress, and pay by
+subscription or day pass. Discovery rewards what
+actually *works*, not what goes viral.
 
 `Next.js` `AWS` `Cognito` `Stripe Connect` `PostHog`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 BASE
-**Clean-room agent operating system**
+### Agent Factory
+**The system I run my work on**
 
-A from-scratch foundation for agent-run software
-delivery: a file-backed board, an orchestrator that
-plans, executor agents in isolated git worktrees, and
-capability-scoped permissions so agents can't reach
-past their lane.
+A team of AI agents, each with its own lane, sharing
+one memory and one knowledge base. They plan, build
+and report, and nothing counts as done without
+evidence. It's how one person keeps a company, client
+work and a day job moving at once.
 
-`Rust` `Tauri` `Python` `SQLite` `MCP`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 Second Brain
-**Agent-queryable knowledge base**
-
-Every meeting, decision, and system fact ingested into
-a linked, versioned vault my agents read *before* they
-answer. It's the difference between an assistant that
-guesses and one that knows.
-
-`Knowledge graphs` `RAG` `MCP servers` `Local LLM`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛰️ TITAN
-**Local-first control plane**
-
-The desktop cockpit over the whole stack — swarm HUD,
-run history, cost telemetry, and local voice dictation
-that never leaves the machine.
-
-`Tauri` `Next.js` `SQLite` `faster-whisper` `Ollama`
+`Claude` `MCP` `Knowledge graphs` `Python` `AWS`
 
 </td>
 </tr>
@@ -92,13 +59,11 @@ that never leaves the machine.
 
 <br>
 
-## `>` how I ship
+## `>` what I can build for you
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
-  <img src="./assets/pipeline-dark.svg" alt="Delivery pipeline: capture, plan, build, prove, ship" width="100%">
-</picture>
+- **Workflow automation:** the repetitive work your team does by hand, done by software that reports back.
+- **Websites and storefronts:** fast, modern sites and online stores, live and maintained.
+- **AI that knows your business:** assistants grounded in your own documents, not guesses.
 
 <br>
 
@@ -120,15 +85,14 @@ that never leaves the machine.
   <img src="./assets/stats-dark.svg" alt="GitHub activity statistics" width="100%">
 </picture>
 
-<sub>Rendered from the GitHub API and refreshed daily — no third-party stat service to rate-limit or
-go offline.</sub>
-
 <br>
 
 ---
 
 <div align="center">
-  <sub><b>Los Angeles, CA</b> · building in public where I can, in private where I must.</sub>
+  <b>Have something that should run itself?</b>
+  <br>
+  <a href="mailto:alansobenes@gmail.com?subject=Project%20inquiry"><b>alansobenes@gmail.com</b></a> · <a href="https://www.linkedin.com/in/alan-sobenes/">LinkedIn</a> · AWS Certified DevOps Engineer, Professional
   <br><br>
-  <a href="mailto:alansobenes@gmail.com"><b>alansobenes@gmail.com</b></a>
+  <sub>Los Angeles, CA</sub>
 </div>
