@@ -1,6 +1,8 @@
 name: Refresh profile stats
 
-# Regenerates assets/stats-*.svg from live GitHub data and commits the result.
+# Regenerates the stats SVGs from live GitHub data and publishes them to the
+# profile-stats branch, which README.md loads them from. main only accepts pull
+# requests, so this job never pushes there.
 # Self-hosting these means the profile never depends on a third-party render
 # service that can rate-limit, 503, or shut down.
 
@@ -44,14 +46,38 @@ jobs:
       - name: Validate SVGs decode as images
         run: node scripts/check-svg.js
 
-      - name: Commit if changed
+      - name: Publish to profile-stats if changed
+        shell: bash
         run: |
+          branch='refs/heads/profile-stats'
+          out="$RUNNER_TEMP/profile-stats"
           git config user.name  'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git diff --quiet -- assets; then
+
+          # ls-remote exits 2 only when the branch does not exist yet.
+          found=0
+          git ls-remote --exit-code origin "$branch" || found=$?
+          case "$found" in
+            0)
+              git fetch --depth=1 origin "$branch"
+              git worktree add --detach "$out" FETCH_HEAD
+              ;;
+            2)
+              git worktree add --detach "$out"
+              git -C "$out" checkout --orphan profile-stats
+              git -C "$out" rm -rfq .
+              ;;
+            *)
+              echo "Could not read $branch (git exit $found)."
+              exit 1
+              ;;
+          esac
+
+          cp assets/stats-dark.svg assets/stats-light.svg "$out/"
+          git -C "$out" add stats-dark.svg stats-light.svg
+          if git -C "$out" diff --cached --quiet; then
             echo 'No stat changes.'
             exit 0
           fi
-          git add assets
-          git commit -m 'chore: refresh profile stats [skip ci]'
-          git push
+          git -C "$out" commit -m 'chore: refresh profile stats'
+          git push origin "$(git -C "$out" rev-parse HEAD):$branch"
