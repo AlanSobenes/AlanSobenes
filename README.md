@@ -80,9 +80,9 @@ a day job all moving at once.
 ## `>` activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats-dark.svg" alt="GitHub activity statistics" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlanSobenes/AlanSobenes/profile-stats/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlanSobenes/AlanSobenes/profile-stats/stats-light.svg">
+  <img src="https://raw.githubusercontent.com/AlanSobenes/AlanSobenes/profile-stats/stats-dark.svg" alt="GitHub activity statistics" width="100%">
 </picture>
 
 <br>
